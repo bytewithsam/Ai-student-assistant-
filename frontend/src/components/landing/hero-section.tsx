@@ -16,6 +16,7 @@ export function HeroSection() {
         fill
         priority
         quality={90}
+        sizes="100vw"
         className="object-cover object-center"
       />
 
@@ -24,10 +25,10 @@ export function HeroSection() {
         aria-hidden="true"
         className="absolute inset-0 bg-[#07101c]/70"
       />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-b from-[#070c14]/80 via-[#070c14]/40 to-[#070c14]/95"
-        />
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 bg-gradient-to-b from-[#070c14]/80 via-[#070c14]/40 to-[#070c14]/95"
+      />
 
       {/* Hero Content */}
       <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center px-6 pb-20 pt-28 text-center">
@@ -63,7 +64,7 @@ export function HeroSection() {
             size="lg"
             className="h-12 w-full px-8 text-sm font-medium sm:w-auto"
           >
-            <Link href="#modules">Explore Features</Link>
+            <Link href="#features">Explore Features</Link>
           </Button>
         </div>
 
@@ -77,8 +78,8 @@ export function HeroSection() {
 
       {/* Minimal Scroll Indicator (inspired by reference screenshot) */}
       <a
-        href="#modules"
-        aria-label="Scroll to explore features"
+        href="#about"
+        aria-label="Scroll to learn more about AI Student Companion"
         className="absolute bottom-7 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-white/50 transition-colors hover:text-white/80"
       >
         <span className="flex h-8 w-5 items-start justify-center rounded-full border border-white/35 p-1">
